@@ -26,6 +26,8 @@ When administrators click the “Add Student” or “Update Student” icons fr
 
 ## PDF List Panel
 
+![image](https://github.com/user-attachments/assets/c5e9cb7d-eae2-496c-887b-e3ce075de490)
+
 The PDF List Panel provides administrators with a centralized view of all previously exported student lists in PDF format. This allows for easy access and reference to these documents as needed.
 
 ## Super Admin Dashboard
