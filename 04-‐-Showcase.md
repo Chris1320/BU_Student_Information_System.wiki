@@ -24,11 +24,11 @@ The Account Settings page allows administrators to update their personal informa
 
 When administrators click the “Add Student” or “Update Student” icons from the Dashboard, a dedicated form appears. In the case of adding a new student, the form presents empty fields for the administrator to fill in the student's details. For updating an existing student, the form is pre-populated with the student's current information, allowing the administrator to make any necessary changes.
 
-## PDF List Panel
+## PDF Export Panel
 
 ![image](https://github.com/user-attachments/assets/c5e9cb7d-eae2-496c-887b-e3ce075de490)
 
-The PDF List Panel provides administrators with a centralized view of all previously exported student lists in PDF format. This allows for easy access and reference to these documents as needed.
+The PDF Export Panel allows administrators to export student information sheets in PDF format. This allows for easy access and reference to these documents as needed, outside the Baliuag University Student Information System.
 
 ## Super Admin Dashboard
 
