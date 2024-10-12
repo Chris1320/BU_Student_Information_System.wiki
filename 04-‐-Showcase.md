@@ -28,6 +28,8 @@ When administrators click the “Add Student” or “Update Student” icons fr
 
 ![image](https://github.com/user-attachments/assets/77dc9bcd-6a73-47b6-8ffa-0b443c87b263)
 
+![image](https://github.com/user-attachments/assets/477bae66-1583-4fb6-8f1e-db345ce925bb)
+
 The PDF Export Panel allows administrators to export student information sheets in PDF format. This allows for easy access and reference to these documents as needed, outside the Baliuag University Student Information System.
 
 ## Super Admin Dashboard
